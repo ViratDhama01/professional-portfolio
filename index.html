@@ -278,6 +278,21 @@
     .dots i { aspect-ratio: 1; border-radius: 50%; background: #3f5546; }
     .dots .active { background: #b9fa9e; }
     .dots .soft { background: #75a987; }
+  
+    /* Design and motion feature */
+    .motion-feature { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:clamp(24px,4vw,54px); align-items:center; padding:clamp(18px,3.5vw,42px); background:#17191d; color:#f8f7f2; border:1px solid rgba(255,255,255,.1); border-radius:28px; box-shadow:0 22px 65px rgba(32,33,40,.13); }
+    .motion-media { min-width:0; margin:0; }
+    .motion-media video { display:block; width:100%; aspect-ratio:7/4; object-fit:contain; background:#0c0d0f; border-radius:14px; border:1px solid rgba(255,255,255,.13); }
+    .motion-media figcaption { display:flex; justify-content:space-between; gap:12px; margin-top:13px; color:#a9abb2; font-size:10px; letter-spacing:.1em; text-transform:uppercase; }
+    .motion-copy { min-width:0; }
+    .motion-copy .project-type { color:var(--lime); font-size:10px; letter-spacing:.14em; text-transform:uppercase; }
+    .motion-copy h3 { font-size:clamp(30px,4vw,52px); font-weight:700; letter-spacing:-.055em; line-height:1.04; margin:15px 0; }
+    .motion-copy p { color:#bfc1c7; font-size:15px; line-height:1.7; }
+    .motion-tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:24px; }
+    .motion-tags span { border:1px solid #51535a; border-radius:999px; padding:8px 12px; font-size:11px; color:#e4e5e8; }
+    .motion-media video:focus-visible { outline:2px solid var(--lime); outline-offset:4px; }
+    @media(max-width:800px) { .motion-feature { grid-template-columns:1fr; border-radius:22px; } .motion-copy h3 { margin-top:10px; } }
+
   </style>
 </head>
 <body>
@@ -293,6 +308,7 @@
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
       <a href="#visuals">Visuals</a>
+      <a href="#design">Design</a>
       <a href="#credentials">Credentials</a>
       <a href="#profile">Contact</a>
       <a class="nav-linkedin" href="https://www.linkedin.com/in/viratdhama/" target="_blank" rel="noopener noreferrer">LinkedIn </a>
@@ -326,6 +342,29 @@
       </div>
     </section>
     
+    
+    <section class="section" id="design" aria-labelledby="design-title">
+      <div class="section-intro" data-reveal>
+        <div><p class="section-kicker">Creative practice</p><h2 id="design-title">Design &amp;<br>motion.</h2></div>
+        <p class="section-copy">Exploring the intersection of technology, visual storytelling and personal identity.</p>
+      </div>
+      <article class="motion-feature" data-reveal>
+        <figure class="motion-media">
+          <video controls playsinline preload="metadata" aria-label="Viraat Dhama personal introduction film">
+            <source src="./assets/design-showreel.mp4" type="video/mp4">
+            Your browser does not support embedded video. <a href="./assets/design-showreel.mp4">Open the film.</a>
+          </video>
+          <figcaption><span>01 / Personal introduction</span><span>00:25 · Film</span></figcaption>
+        </figure>
+        <div class="motion-copy">
+          <span class="project-type">Selected creative work · 2026</span>
+          <h3>Identity in motion.</h3>
+          <p>A cinematic personal introduction exploring rhythm, composition, contrast and visual identity. A creative counterpart to my work in artificial intelligence and software.</p>
+          <div class="motion-tags" aria-label="Design disciplines"><span>Visual design</span><span>Motion graphics</span><span>Video editing</span><span>Creative direction</span><span>Visual storytelling</span></div>
+        </div>
+      </article>
+    </section>
+
     <section class="section" id="work" aria-labelledby="work-title">
       <div class="section-intro" data-reveal>
         <div><p class="section-kicker">Selected public work</p><h2 id="work-title">Built to make<br>ideas useful.</h2></div>
@@ -406,7 +445,7 @@
       </div>
       <div class="toolkit-panel" data-reveal>
         <p class="toolkit-label">Technology toolkit</p>
-        <div class="toolkit-tags"><span class="toolkit-tag">Python</span><span class="toolkit-tag">NumPy</span><span class="toolkit-tag">Pandas</span><span class="toolkit-tag">scikit-learn</span><span class="toolkit-tag">Streamlit</span><span class="toolkit-tag">FastAPI</span><span class="toolkit-tag">React</span><span class="toolkit-tag">Git</span><span class="toolkit-tag">Artificial Intelligence</span><span class="toolkit-tag">Full-Stack Development</span><span class="toolkit-tag">Creativity &amp; Innovation</span><span class="toolkit-tag">Problem Solving</span></div>
+        <div class="toolkit-tags"><span class="toolkit-tag">Python</span><span class="toolkit-tag">NumPy</span><span class="toolkit-tag">Pandas</span><span class="toolkit-tag">scikit-learn</span><span class="toolkit-tag">Streamlit</span><span class="toolkit-tag">FastAPI</span><span class="toolkit-tag">React</span><span class="toolkit-tag">Git</span><span class="toolkit-tag">Artificial Intelligence</span><span class="toolkit-tag">Full-Stack Development</span><span class="toolkit-tag">Creativity &amp; Innovation</span><span class="toolkit-tag">Visual Design</span><span class="toolkit-tag">Motion Graphics</span><span class="toolkit-tag">Video Editing</span><span class="toolkit-tag">Problem Solving</span></div>
         <div class="research-note"><strong>Research interests</strong><p>Prompt engineering, AI applications, and intelligent systems.</p></div>
       </div>
     </section>
